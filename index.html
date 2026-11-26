@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a2a">
+  <meta name="description" content="Juego cooperativo de 15 minutos para practicar la prevención de riesgos laborales.">
+  <title>Turno Seguro — Reto cooperativo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Turno Seguro, inicio">
+        <span class="brand-mark" aria-hidden="true">TS</span>
+        <span>Turno <strong>Seguro</strong></span>
+      </a>
+      <span class="session-label"><span class="live-dot" aria-hidden="true"></span> RETO DE EQUIPO</span>
+    </header>
+
+    <section class="intro-panel" id="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">PREVENCIÓN DE RIESGOS LABORALES · 15 MIN</p>
+        <h1>Un turno.<br><span>Cinco retos.</span></h1>
+        <p class="intro-lede">La seguridad no depende de una sola persona. Hablad, escuchad y resolved cada situación como equipo.</p>
+        <div class="how-to-play">
+          <h2>Cómo jugar</h2>
+          <ol>
+            <li><span>01</span> Reunid al equipo frente a la pantalla.</li>
+            <li><span>02</span> Leed el reto y debatid las opciones.</li>
+            <li><span>03</span> Contestad las cuatro preguntas de cada situación y avanzad en cuanto haya consenso.</li>
+          </ol>
+        </div>
+        <button class="button button-primary start-button" id="start-button" type="button" disabled>
+          Empezar el turno <span aria-hidden="true">→</span>
+        </button>
+        <p class="fine-print">5 retos · 4 decisiones por reto · 15 minutos en total</p>
+      </div>
+      <aside class="intro-aside" aria-label="Preparación del equipo">
+        <div class="aside-icon" aria-hidden="true">✳</div>
+        <p class="eyebrow">ANTES DE EMPEZAR</p>
+        <h2>Elegid vuestros roles</h2>
+        <ul class="role-list">
+          <li><span class="role-number">1</span><span><strong>Facilitador/a</strong><small>Reparte los turnos de palabra.</small></span></li>
+          <li><span class="role-number">2</span><span><strong>Observador/a</strong><small>Busca riesgos que quizá se escapen.</small></span></li>
+          <li><span class="role-number">3</span><span><strong>Portavoz</strong><small>Selecciona la respuesta consensuada.</small></span></li>
+        </ul>
+        <p class="aside-note">¿Sois menos? Una persona puede asumir varios roles.</p>
+      </aside>
+    </section>
+
+    <section class="game-panel hidden" id="game" aria-live="polite">
+      <div class="game-heading">
+        <div>
+          <p class="eyebrow">TURNO EN CURSO</p>
+          <h1 id="round-title">Reto 1</h1>
+        </div>
+        <div class="timer-card" id="timer-card">
+          <span class="timer-caption">TIEMPO DEL TURNO</span>
+          <span class="timer-value" id="timer" role="timer" aria-label="15 minutos restantes">15:00</span>
+        </div>
+      </div>
+      <div class="progress-row">
+        <div class="progress-track" role="progressbar" aria-label="Progreso del juego" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="progress-track">
+          <span id="progress-fill"></span>
+        </div>
+        <span class="progress-label" id="progress-label">PREGUNTA 1 DE 20</span>
+      </div>
+      <div class="game-grid">
+        <article class="challenge-card">
+          <div class="challenge-meta">
+            <span class="category-tag" id="category">SITUACIÓN</span>
+            <span class="team-score"><span aria-hidden="true">✳</span> <span id="score">0</span> puntos de equipo</span>
+          </div>
+          <h2 id="scenario-title"></h2>
+          <p class="scenario-description" id="scenario-description"></p>
+          <p class="question-label" id="question-prompt">¿QUÉ HACÉIS COMO EQUIPO?</p>
+          <div class="options" id="options"></div>
+          <div class="feedback hidden" id="feedback" aria-live="assertive"></div>
+          <div class="round-takeaway hidden" id="round-takeaway">
+            <strong>Idea clave</strong>
+            <p id="round-takeaway-text"></p>
+          </div>
+          <button class="button button-primary next-button hidden" id="next-button" type="button">Siguiente decisión <span aria-hidden="true">→</span></button>
+        </article>
+        <aside class="discussion-card">
+          <p class="eyebrow">PISTA PARA DEBATIR</p>
+          <h2 id="discussion-title">Antes de decidir</h2>
+          <p id="discussion-prompt"></p>
+          <div class="discussion-divider"></div>
+        </aside>
+      </div>
+      <p class="round-status" id="round-status">Debatid la situación y elegid por consenso; después pulsad «Siguiente decisión».</p>
+    </section>
+
+    <section class="summary-panel hidden" id="summary" aria-live="polite">
+      <p class="eyebrow">TURNO COMPLETADO · 15 MIN</p>
+      <div class="summary-header">
+        <div>
+          <h1 id="summary-title">Buen trabajo, equipo.</h1>
+          <p id="summary-message"></p>
+        </div>
+        <div class="final-score"><span id="final-score">0</span><small>PUNTOS</small></div>
+      </div>
+      <h2 class="review-heading">Lo que os lleváis del turno</h2>
+      <div class="review-list" id="review-list"></div>
+      <button class="button button-primary" id="restart-button" type="button">Jugar otra vez <span aria-hidden="true">↻</span></button>
+    </section>
+
+    <noscript><p class="noscript-message">Activa JavaScript en tu navegador para jugar a Turno Seguro.</p></noscript>
+  </main>
+</body>
+</html>

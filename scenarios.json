@@ -1,0 +1,452 @@
+[
+  {
+    "category": "ORDEN Y LIMPIEZA",
+    "title": "Un derrame en el pasillo",
+    "description": "Al volver de una pausa, veis un líquido derramado junto a una zona de paso. Se acerca gente con prisa y no sabéis qué producto es.",
+    "prompt": "¿Cómo podéis evitar que alguien se caiga sin exponeros a un riesgo desconocido?",
+    "discussion": "Debatid cómo impedir el acceso al derrame sin acercaros y qué ruta alternativa ofrecer.",
+    "takeaway": "Señalizad y comunicad el peligro cuanto antes; la limpieza debe hacerla personal formado con el procedimiento y el equipo adecuados.",
+    "options": [
+      {
+        "text": "Avisad al equipo, mantened distancia e impedid el paso sin acercaros al líquido. Comunicad que es una sustancia desconocida para que la persona responsable active el procedimiento adecuado.",
+        "correct": true,
+        "feedback": "Primero evitad nuevas exposiciones: advertid a otras personas y notificadlo. No manipuléis una sustancia desconocida."
+      },
+      {
+        "text": "Limpiadlo deprisa con papel y tiradlo a la papelera, así el pasillo queda despejado antes de que llegue más gente y nadie tiene que desviarse.",
+        "correct": false,
+        "feedback": "No se conoce qué líquido es. Limpiarlo sin formación o protección podría causar contacto con una sustancia peligrosa."
+      },
+      {
+        "text": "Dejadlo donde está y comentadlo al siguiente turno; mientras tanto, confiad en que quienes pasen lo vean y puedan rodearlo sin problema.",
+        "correct": false,
+        "feedback": "El riesgo sigue activo y alguien puede resbalar. Hay que alertar y comunicarlo en cuanto se detecte."
+      }
+    ],
+    "followUps": [
+      {
+        "prompt": "Al avisar, ¿qué información ayuda más a gestionar el derrame?",
+        "discussion": "Comentad qué datos podéis observar desde lejos, sin tocar ni oler el producto.",
+        "options": [
+          {
+            "text": "Indicad la ubicación exacta, el tamaño aproximado, si bloquea una ruta y que el contenido no está identificado. Añadid si alguien necesita ayuda, sin acercaros para comprobarlo.",
+            "correct": true,
+            "feedback": "Una descripción clara permite responder mejor. Decid solo lo que observáis; no intentéis identificar el contenido por vuestra cuenta."
+          },
+          {
+            "text": "Decid que seguramente es agua y que no parece grave para tranquilizar al equipo. Así evitáis alarmar a nadie mientras esperáis a que llegue ayuda.",
+            "correct": false,
+            "feedback": "No adivinéis el contenido. Minimizar un peligro desconocido puede exponer a otras personas."
+          },
+          {
+            "text": "Acercaos al envase para leer la etiqueta y averiguar qué producto se ha derramado. Con esa información podréis decidir vosotros mismos cómo limpiarlo.",
+            "correct": false,
+            "feedback": "No os acerquéis a una sustancia desconocida para investigar. Comunicad lo que podéis ver desde una distancia segura."
+          }
+        ]
+      },
+      {
+        "prompt": "Una persona propone poner una silla junto al líquido y seguir usando el pasillo. ¿Qué hacéis?",
+        "discussion": "Acordad cómo avisar a quienes se acerquen y mantener una ruta alternativa despejada.",
+        "options": [
+          {
+            "text": "Advertid a quienes se acerquen, mantened despejada una ruta alternativa y avisad a la persona responsable para que delimite la zona con los medios previstos.",
+            "correct": true,
+            "feedback": "Una silla no controla el acceso de forma fiable. La zona debe quedar claramente advertida y gestionarse según el procedimiento del centro."
+          },
+          {
+            "text": "Dejad una silla junto al charco y pedid en voz alta que la gente pase con cuidado, sin interrumpir el uso habitual del pasillo.",
+            "correct": false,
+            "feedback": "Confiar solo en que la gente lo vea no evita que alguien pase o resbale. Hay que comunicar y controlar el riesgo."
+          },
+          {
+            "text": "Empujad el líquido con el pie hacia una esquina para liberar el centro del pasillo; después avisad si todavía queda algo en el suelo.",
+            "correct": false,
+            "feedback": "Moverlo puede extender el derrame y exponeros al contacto. No lo manipuléis."
+          }
+        ]
+      },
+      {
+        "prompt": "Una vez atendido el derrame, ¿qué medida ayudaría a evitar que vuelva a ocurrir?",
+        "discussion": "Comentad qué origen podría tener el derrame y cómo comunicarlo sin acercaros a la zona.",
+        "options": [
+          {
+            "text": "Notificad el origen que hayáis observado y pedid que se revise el área y el procedimiento de limpieza para corregir la causa, no solo el charco.",
+            "correct": true,
+            "feedback": "Investigar y comunicar la causa permite proponer medidas preventivas, además de gestionar el riesgo inmediato."
+          },
+          {
+            "text": "Colocad un cartel permanente de suelo mojado en el pasillo y dejad que cada persona decida si puede pasar cuando no vea líquido.",
+            "correct": false,
+            "feedback": "Una señal fija no elimina la causa del derrame ni informa con precisión cuándo existe el peligro."
+          },
+          {
+            "text": "Esperad a que ocurra otro derrame y comparad entonces si parece el mismo, porque quizá haya sido un incidente aislado.",
+            "correct": false,
+            "feedback": "No hace falta esperar a que el riesgo se repita para comunicarlo y revisar cómo prevenirlo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "ERGONOMÍA",
+    "title": "La pantalla al final del día",
+    "description": "Una compañera lleva horas trabajando con el portátil en una mesa baja. Se encorva para ver la pantalla y comenta que le molesta el cuello.",
+    "prompt": "¿Qué cambio inmediato y qué conversación pueden ayudar más?",
+    "discussion": "Revisad qué partes del puesto ajustaríais además de la pantalla.",
+    "takeaway": "Ajustad el puesto a la persona, haced pausas y notificad molestias para valorar medidas ergonómicas adecuadas.",
+    "options": [
+      {
+        "text": "Elevad el portátil con libros para mirar la pantalla de frente y seguid usando su teclado aunque quede alto, incómodo y obligue a levantar los hombros.",
+        "correct": false,
+        "feedback": "Elevar la pantalla ayuda, pero escribir con el teclado elevado puede crear otra postura forzada. Conviene ajustar pantalla y teclado por separado."
+      },
+      {
+        "text": "Revisad juntos silla, pantalla y postura; separad pantalla y teclado si hay equipo disponible. Acordad pausas y comunicad la molestia si persiste.",
+        "correct": true,
+        "feedback": "La pantalla, el teclado y la postura deben poder ajustarse conjuntamente. Las molestias recurrentes se comunican para valorar el puesto."
+      },
+      {
+        "text": "Recordadle que se siente recta, que evite encorvarse y que espere unos días para acostumbrarse antes de pedir cambios en el puesto.",
+        "correct": false,
+        "feedback": "La postura no se corrige solo con voluntad: hay que revisar el diseño y ajuste del puesto, y no ignorar las molestias."
+      }
+    ],
+    "followUps": [
+      {
+        "prompt": "Al probar el ajuste, la pantalla queda bien pero el teclado está demasiado alto. ¿Qué priorizáis?",
+        "discussion": "Identificad qué recursos permitirían ajustar pantalla y teclado por separado.",
+        "options": [
+          {
+            "text": "Elevad la pantalla y, si están disponibles, usad teclado y ratón externos. Ajustad también silla y mesa para que los brazos descansen y la postura resulte cómoda.",
+            "correct": true,
+            "feedback": "Separar pantalla y teclado permite ajustar ambos sin forzar hombros, muñecas o cuello. La configuración debe adaptarse a la persona."
+          },
+          {
+            "text": "Dejad la pantalla elevada y mantened los brazos en alto para alcanzar el teclado; así no tendréis que cambiar la organización del puesto a mitad de jornada.",
+            "correct": false,
+            "feedback": "Sostener los brazos en una postura elevada puede crear nuevas molestias. Ajustad el equipo y el puesto."
+          },
+          {
+            "text": "Alejad mucho la pantalla para evitar acercaros a ella, aunque el texto quede pequeño y tengáis que inclinar el cuello para poder leerlo.",
+            "correct": false,
+            "feedback": "Una pantalla difícil de leer puede hacer que la persona vuelva a inclinarse. Buscad una distancia y altura cómodas."
+          }
+        ]
+      },
+      {
+        "prompt": "La molestia vuelve varios días seguidos aunque se haya ajustado el puesto. ¿Cuál es el siguiente paso?",
+        "discussion": "Ensayad cómo comunicar la molestia con claridad, sin diagnosticarla ni restarle importancia.",
+        "options": [
+          {
+            "text": "Explicad a la persona responsable cuándo aparece la molestia y qué ajustes habéis probado; pedid que se revise el puesto y os indiquen cómo proceder.",
+            "correct": true,
+            "feedback": "Las molestias persistentes deben comunicarse para valorar el puesto y las medidas preventivas. No hace falta esperar a que empeoren."
+          },
+          {
+            "text": "Esperad unas semanas más y continuad con la misma configuración; quizá la molestia desaparezca cuando la compañera se acostumbre al puesto.",
+            "correct": false,
+            "feedback": "Ignorar molestias recurrentes retrasa la revisión de posibles factores del puesto."
+          },
+          {
+            "text": "Coged la silla de otra persona y cambiadla por la actual sin consultarlo; si parece más cómoda, dejadla allí de forma permanente.",
+            "correct": false,
+            "feedback": "Un cambio improvisado puede no resolver el problema y afectar a otra persona. Solicitad una revisión adecuada."
+          }
+        ]
+      },
+      {
+        "prompt": "El equipo quiere prevenir nuevas molestias durante las próximas semanas. ¿Qué plan es más útil?",
+        "discussion": "Acordad cómo revisar el ajuste del puesto y registrar si las molestias continúan.",
+        "options": [
+          {
+            "text": "Comprobad los ajustes con la persona, organizad pausas razonables y comunicad cualquier molestia persistente para que se valore el puesto.",
+            "correct": true,
+            "feedback": "Combinar ajustes, pausas y comunicación permite detectar si las medidas funcionan y pedir una revisión cuando haga falta."
+          },
+          {
+            "text": "Elegid una postura única para todas las personas y pedid que la mantengan durante toda la jornada sin cambiar el puesto.",
+            "correct": false,
+            "feedback": "Las personas y sus tareas varían; una sola postura rígida no sustituye un puesto ajustable ni las pausas."
+          },
+          {
+            "text": "Retirad el teclado externo para que el escritorio quede despejado y dejad de hablar del tema si la molestia baja un día.",
+            "correct": false,
+            "feedback": "Un día con menos molestias no confirma que el problema esté resuelto; conviene conservar ajustes útiles y comunicar recurrencias."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "MANIPULACIÓN DE CARGAS",
+    "title": "Una caja demasiado pesada",
+    "description": "Hay que mover una caja voluminosa. Al intentar levantarla, una persona del equipo nota que pesa más de lo esperado y la caja tapa parte de la vista.",
+    "prompt": "¿Cómo organizáis la tarea antes de volver a intentarlo?",
+    "discussion": "Acordad qué revisar antes del movimiento y qué ayuda tenéis disponible.",
+    "takeaway": "Evaluad la carga y el recorrido; usad ayudas mecánicas o pedid apoyo según la formación y el procedimiento del centro.",
+    "options": [
+      {
+        "text": "Detened la tarea, comprobad peso, tamaño y recorrido y buscad una ayuda mecánica o apoyo adecuado. Retomadla solo cuando podáis moverla con seguridad.",
+        "correct": true,
+        "feedback": "Detenerse y planificar reduce el riesgo. Usad ayudas disponibles y seguid la formación; no hay una técnica única que haga segura cualquier carga."
+      },
+      {
+        "text": "Levantadla entre dos ahora mismo, aunque no hayáis comprobado el peso ni acordado quién guía el movimiento; terminaréis antes y podréis despejar la zona.",
+        "correct": false,
+        "feedback": "Trabajar en pareja sin valorar la carga o coordinarse aún puede provocar sobreesfuerzos y golpes."
+      },
+      {
+        "text": "Girad el torso para pasar por el hueco disponible y dejad la caja cuanto antes, aunque tape parte de la vista y el recorrido no esté despejado.",
+        "correct": false,
+        "feedback": "Girar con una carga y con visión limitada aumenta el riesgo. Primero planificad un recorrido despejado y una ayuda adecuada."
+      }
+    ],
+    "followUps": [
+      {
+        "prompt": "El recorrido hasta el destino está parcialmente bloqueado. ¿Qué hacéis antes de mover la caja?",
+        "discussion": "Identificad obstáculos que podéis retirar sin riesgo y cómo comprobar que el trayecto quede libre.",
+        "options": [
+          {
+            "text": "Parad antes de levantar la caja. Despejad el recorrido solo si podéis hacerlo sin riesgo o acordad una ruta alternativa y comprobad que está libre.",
+            "correct": true,
+            "feedback": "Planificar el recorrido evita tropiezos y movimientos bruscos. No empecéis hasta tener un trayecto adecuado."
+          },
+          {
+            "text": "Pedid a una persona que camine delante apartando cosas mientras el resto transporta la caja, para no perder tiempo en organizar el recorrido antes.",
+            "correct": false,
+            "feedback": "Mover una carga con el recorrido aún obstruido expone a quien la transporta y a quien intenta despejar el paso."
+          },
+          {
+            "text": "Pasad deprisa de lado por el hueco estrecho, procurando que la caja no roce los obstáculos aunque no podáis ver bien el suelo.",
+            "correct": false,
+            "feedback": "La prisa y un paso estrecho dificultan mantener el control y la visibilidad."
+          }
+        ]
+      },
+      {
+        "prompt": "La ayuda mecánica necesaria no está disponible y no tenéis claro el peso máximo que podéis mover. ¿Qué decidís?",
+        "discussion": "Nombrad a quién pedir instrucciones o recursos antes de reanudar la tarea.",
+        "options": [
+          {
+            "text": "No levantéis la caja todavía. Solicitad la ayuda mecánica o las instrucciones necesarias y retomad la tarea solo cuando el método sea adecuado.",
+            "correct": true,
+            "feedback": "No improviséis cuando la carga supera lo que podéis manejar con seguridad. Pedid los recursos y orientación necesarios."
+          },
+          {
+            "text": "Reunid a varias personas e intentad levantarla de una vez; aunque nadie conozca el peso, entre todos quizá resulte más fácil moverla.",
+            "correct": false,
+            "feedback": "Sumar personas sin planificar ni valorar la carga no garantiza un manejo seguro."
+          },
+          {
+            "text": "Volcad el contenido en el suelo y llevadlo en varios viajes, sin revisar primero qué contiene ni si puede romperse o causar otro riesgo.",
+            "correct": false,
+            "feedback": "El contenido podría ser frágil, peligroso o desconocido. No cambiéis la tarea sin comprobarlo y acordar un método seguro."
+          }
+        ]
+      },
+      {
+        "prompt": "¿Qué cambio organizativo ayudaría a que la próxima manipulación de cargas fuera más segura?",
+        "discussion": "Proponed cómo preparar el espacio, los recursos y la coordinación antes de mover otra carga.",
+        "options": [
+          {
+            "text": "Planificad la tarea, mantened el recorrido despejado y confirmad que hay una ayuda adecuada y personas formadas antes de iniciar el movimiento.",
+            "correct": true,
+            "feedback": "Preparar recursos, espacio y coordinación antes de empezar reduce la necesidad de improvisar durante la manipulación."
+          },
+          {
+            "text": "Dejad las cajas más pesadas en el suelo del pasillo para que el equipo pueda decidir en el momento cómo moverlas.",
+            "correct": false,
+            "feedback": "Almacenar cargas en una ruta de paso crea un obstáculo y no resuelve cómo manipularlas de forma segura."
+          },
+          {
+            "text": "Asignad siempre la tarea a la persona más rápida y pedidle que la haga sola para evitar retrasar al resto.",
+            "correct": false,
+            "feedback": "La rapidez o la experiencia individual no sustituyen la evaluación de la carga, los recursos y la formación necesaria."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "EMERGENCIAS",
+    "title": "Suena la alarma",
+    "description": "Durante una tarea, suena la alarma de evacuación. Una persona del equipo propone terminar primero lo que está haciendo; otra no recuerda por dónde salir.",
+    "prompt": "¿Qué prioridad y qué referencia deben guiaros?",
+    "discussion": "Localizad dónde consultar rutas, instrucciones y punto de encuentro del centro.",
+    "takeaway": "Seguid el plan de emergencia del centro, usad las rutas señalizadas y acudid al punto de encuentro sin retrasar la evacuación.",
+    "options": [
+      {
+        "text": "Terminad primero la parte de la tarea que tenéis entre manos y guardad las herramientas; cuando quede todo ordenado, buscad la salida más cercana.",
+        "correct": false,
+        "feedback": "No retraséis la respuesta a la alarma. La evacuación debe seguir el plan establecido, no una ruta improvisada."
+      },
+      {
+        "text": "Interrumpid la tarea y seguid las rutas señalizadas y las instrucciones del plan. Evacuad con calma hasta el punto de encuentro y permaneced allí.",
+        "correct": true,
+        "feedback": "La prioridad es evacuar con calma y seguir el plan del centro, las señales y las instrucciones de las personas responsables."
+      },
+      {
+        "text": "Separad al equipo para que cada persona encuentre una salida distinta y acordad reuniros cuando deje de sonar la alarma.",
+        "correct": false,
+        "feedback": "Separarse dificulta confirmar que todas las personas han llegado. Seguid el plan común y el punto de encuentro."
+      }
+    ],
+    "followUps": [
+      {
+        "prompt": "La salida habitual está bloqueada. ¿Cómo buscáis una alternativa?",
+        "discussion": "Identificad señales e instrucciones del plan que orientan hacia otra salida.",
+        "options": [
+          {
+            "text": "Usad la ruta alternativa señalizada y seguid las instrucciones del personal responsable. Mantened al grupo junto y no volváis atrás para buscar otra salida.",
+            "correct": true,
+            "feedback": "Usad las rutas previstas y las instrucciones del plan. Si una salida no es practicable, la alternativa señalizada guía la evacuación."
+          },
+          {
+            "text": "Regresad al puesto a buscar a una persona que conozca el edificio y preguntadle cuál es la salida más rápida desde esa zona.",
+            "correct": false,
+            "feedback": "No os retraséis ni volváis a la zona de trabajo. Seguid las indicaciones disponibles para evacuar."
+          },
+          {
+            "text": "Entrad en el primer ascensor disponible para bajar más deprisa, aunque el plan de emergencia no indique que deba utilizarse.",
+            "correct": false,
+            "feedback": "No uséis ascensores durante una evacuación salvo que el plan del centro indique expresamente una medida accesible específica."
+          }
+        ]
+      },
+      {
+        "prompt": "Ya estáis en el punto de encuentro y alguien se da cuenta de que una compañera no aparece. ¿Qué hacéis?",
+        "discussion": "Acordad quién debe recibir la información para coordinar la respuesta.",
+        "options": [
+          {
+            "text": "Avisad de inmediato a quien coordina en el punto de encuentro, decid quién falta y dónde la visteis por última vez; no reingreséis al edificio.",
+            "correct": true,
+            "feedback": "Transmitid la información a quien coordina la emergencia. Nadie debe reingresar por su cuenta."
+          },
+          {
+            "text": "Volved por vuestra cuenta al recorrido de evacuación para buscarla, así podréis confirmar rápidamente si salió por otra puerta.",
+            "correct": false,
+            "feedback": "Reingresar puede poner en peligro a más personas y dificultar la emergencia. Avisad al personal responsable."
+          },
+          {
+            "text": "Esperad en silencio hasta que termine la alarma; entonces podréis preguntar al resto y comprobar tranquilamente si alguien no ha llegado.",
+            "correct": false,
+            "feedback": "Comunicad la ausencia en cuanto se detecte para que el equipo de emergencia pueda actuar."
+          }
+        ]
+      },
+      {
+        "prompt": "Después de la evacuación, detectáis que una ruta estaba parcialmente bloqueada. ¿Qué hacéis con esa información?",
+        "discussion": "Preparad un aviso concreto para que se pueda revisar la ruta antes de otra emergencia.",
+        "options": [
+          {
+            "text": "Comunicad el bloqueo a la persona responsable para que se revise la ruta y se corrija el problema según el plan del centro.",
+            "correct": true,
+            "feedback": "Informar de obstáculos permite corregirlos y mantener practicables las rutas previstas para una emergencia."
+          },
+          {
+            "text": "Dejadlo como está si finalmente pudisteis salir y comentadlo solo si vuelve a ocurrir durante otra alarma.",
+            "correct": false,
+            "feedback": "Que la evacuación haya terminado no elimina el peligro de una ruta parcialmente bloqueada."
+          },
+          {
+            "text": "Cambiad por vuestra cuenta la ruta oficial y avisad informalmente a algunas personas para que usen otra salida.",
+            "correct": false,
+            "feedback": "Los cambios de rutas deben revisarse y comunicarse mediante el plan y las personas responsables del centro."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "SUSTANCIAS Y COMUNICACIÓN",
+    "title": "Un envase sin identificar",
+    "description": "Encontráis un envase sin etiqueta en una zona de trabajo. Nadie sabe qué contiene y una persona propone usarlo porque parece el producto habitual.",
+    "prompt": "¿Qué decisión protege mejor al equipo y permite resolver la duda?",
+    "discussion": "Acordad cómo impedir que alguien use el envase por error mientras avisáis.",
+    "takeaway": "No uséis sustancias sin identificar. Comunicadlo y aplicad las instrucciones del centro para identificar y gestionar el producto de forma segura.",
+    "options": [
+      {
+        "text": "No lo uséis ni lo trasvaséis. Evitad que otras personas se acerquen y avisad a la persona responsable para que se identifique y gestione según el procedimiento.",
+        "correct": true,
+        "feedback": "Sin identificación no se conocen los peligros ni las medidas de control. No lo uséis y notificadlo para que se gestione correctamente."
+      },
+      {
+        "text": "Acercad la nariz con cuidado para olerlo e intentar reconocer el producto habitual; después decidid si parece seguro utilizarlo en la tarea.",
+        "correct": false,
+        "feedback": "No intentéis identificar una sustancia desconocida oliéndola: podría causar exposición o daño."
+      },
+      {
+        "text": "Pasadlo a un recipiente limpio y anotad el nombre que os parezca más probable, así el envase será más fácil de reconocer para el siguiente turno.",
+        "correct": false,
+        "feedback": "Adivinar el contenido o trasvasarlo crea riesgos y una identificación incorrecta. Seguid el procedimiento y notificadlo."
+      }
+    ],
+    "followUps": [
+      {
+        "prompt": "El envase parece abierto y no sabéis si ha perdido contenido. ¿Qué hacéis?",
+        "discussion": "Preparad un aviso con los hechos observables que ayude a valorar la situación.",
+        "options": [
+          {
+            "text": "No toquéis el envase. Mantened a otras personas a distancia y comunicad que está abierto, sin identificar y podría tener una fuga para que se valore.",
+            "correct": true,
+            "feedback": "Evitad el contacto y notificad los hechos observables. La gestión debe seguir el procedimiento para sustancias desconocidas."
+          },
+          {
+            "text": "Cerrad la tapa y limpiad el exterior con un paño para que parezca ordenado mientras averiguáis después qué producto contiene.",
+            "correct": false,
+            "feedback": "Manipular un envase desconocido puede causar exposición. No lo limpiéis ni intentéis cerrarlo."
+          },
+          {
+            "text": "Tirad el envase a la papelera común para que nadie pueda usarlo por error, sin esperar a confirmar cómo se eliminan sustancias desconocidas.",
+            "correct": false,
+            "feedback": "Desechar una sustancia no identificada por una vía común puede exponer a otras personas y crear un riesgo adicional."
+          }
+        ]
+      },
+      {
+        "prompt": "Una compañera informa de que le ha salpicado una sustancia en la piel. ¿Cómo respondéis?",
+        "discussion": "Localizad de inmediato las instrucciones y los recursos de emergencia del centro.",
+        "options": [
+          {
+            "text": "Detened la exposición, seguid de inmediato las instrucciones de emergencia y primeros auxilios del centro para esa sustancia y avisad a la persona responsable para pedir asistencia.",
+            "correct": true,
+            "feedback": "Actuad sin demora conforme a las instrucciones del centro y del producto, y solicitad asistencia adecuada. No improviséis tratamientos."
+          },
+          {
+            "text": "Esperad a ver si aparece irritación o alguna molestia antes de avisar; si no hay síntomas inmediatos, probablemente no haga falta interrumpir el trabajo.",
+            "correct": false,
+            "feedback": "No retraséis la respuesta a una posible exposición. Seguid de inmediato las indicaciones de emergencia y notificadlo."
+          },
+          {
+            "text": "Aplicad otro producto que tengáis a mano para neutralizar la salpicadura, sin consultar primero las instrucciones de emergencia ni la información disponible.",
+            "correct": false,
+            "feedback": "No improviséis neutralizaciones: pueden empeorar la lesión. Seguid las instrucciones de primeros auxilios aplicables."
+          }
+        ]
+      },
+      {
+        "prompt": "¿Qué práctica reduce la posibilidad de volver a encontrar productos sin identificar?",
+        "discussion": "Acordad cómo guardar, identificar y comunicar envases dañados o etiquetas ilegibles.",
+        "options": [
+          {
+            "text": "Conservad los productos en sus envases correctamente identificados y comunicad cualquier etiqueta dañada para que se gestione según el procedimiento.",
+            "correct": true,
+            "feedback": "Mantener la identificación legible y notificar envases deteriorados ayuda a que el equipo conozca los peligros y las medidas necesarias."
+          },
+          {
+            "text": "Escribid a mano el nombre que parezca más probable y seguid usando el producto mientras alguien confirma si era correcto.",
+            "correct": false,
+            "feedback": "Adivinar el contenido puede crear una identificación falsa y exponer a quien lo manipule."
+          },
+          {
+            "text": "Pasad los productos a recipientes disponibles sin etiqueta para ahorrar espacio y guardadlos juntos en un armario.",
+            "correct": false,
+            "feedback": "Trasvasar a envases sin identificar elimina información esencial y puede provocar un uso o una exposición accidental."
+          }
+        ]
+      }
+    ]
+  }
+]
